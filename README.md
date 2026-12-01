@@ -2,6 +2,8 @@
 
 My repository of answers for Advent of Code: https://adventofcode.com/
 
+No AI was, is, or will be involved in any answers or changes made in this repository. I'm doing Advent of Code to challenge myself; using an AI defeats that.
+
 > [!NOTE]
 >
 > To avoid [AoC copyright issues](https://adventofcode.com/about#faq_copying), the inputs
