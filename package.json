@@ -39,5 +39,8 @@
   ],
   "allowScripts": {
     "esbuild@0.28.2": true
+  },
+  "devDependencies": {
+    "jiti": "^2.7.0"
   }
 }
